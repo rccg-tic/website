@@ -1095,7 +1095,7 @@ button.scrollTopStick.active {
 .desktop-nav nav,
 .desktop-nav nav .nav-bar > ul{
     display: flex;
-    align-items: center;
+    /* align-items: center; */
 }
 .desktop-nav nav{
     margin-top: 10px;
