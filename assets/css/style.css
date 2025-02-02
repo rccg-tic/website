@@ -1026,8 +1026,8 @@ button.scrollTopStick.active {
 }
 .top-bar {
     padding: 15px 0;
-    border-bottom: 5px solid #2c0744b4;
-    background-color: #2c07449c;
+    border-bottom: 5px solid #0c0641;
+    background-color: #4232d8;
 }
 .top-bar .row{
     align-items: center;
@@ -1100,7 +1100,7 @@ button.scrollTopStick.active {
 }
 .desktop-nav nav{
     margin-top: 10px;
-    background-color: #24023f25;
+    background-color: #ffffff;
     position: relative;
     justify-content: space-between;
 }
@@ -1110,7 +1110,7 @@ button.scrollTopStick.active {
     width: 55px;
     height: 100%;
     position: absolute;
-    background-color: #24023f25;
+    background-color: #ffffff;
     top: 0;
 }
 .desktop-nav nav:before{
