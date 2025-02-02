@@ -1564,7 +1564,7 @@ button.scrollTopStick.active {
     position: absolute;
     top: 50%;
     margin-left: 1.8%;
-    opacity: 0;
+    opacity: 1;
 }
 .hero-data h1,
 .hero-data p{
