@@ -3805,7 +3805,7 @@ img.sideimage {
 }
 .our-ministries .ministry:before{
     content: "";
-    background-image: url('../images/ministry-bg.webp');
+    background-image: url('../images/ministry-bg.png');
     background-repeat: no-repeat;
     position: absolute;
     top: 0;
