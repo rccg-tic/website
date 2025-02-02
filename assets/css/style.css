@@ -316,7 +316,7 @@ table {
     color: white;
 }
 .hero-data .text-white{
-    color: #0c0641 !important;
+    /* color: #0c0641 !important; */
 }
 .mobile-nav .donation a.cart img {
     width: 25px;
@@ -1752,7 +1752,7 @@ button.scrollTopStick.active {
     height: 100%;
     top: 0;
     left: 0;
-    background: linear-gradient(#0000004b, #fff);
+    background: linear-gradient(#0000004b, #000000);
 }
 
 .hero-two .hero-data{
