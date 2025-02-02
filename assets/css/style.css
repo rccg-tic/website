@@ -66,6 +66,11 @@ Table of content
     font-family: Bentley;
     src: url(../font/Bentley\ FREE.ttf);
 }
+
+@font-face {
+    font-family: Rockwell;
+    src: url(../font/ROCK.TTF);
+}
 /*  General Style  */
 *,
 p,
@@ -1413,6 +1418,10 @@ button.scrollTopStick.active {
 }
 .header-two .desktop-nav.slideDown .logo a {
     top: 0;
+}
+.sub-header{
+    font-family: "Rockwell";
+    /* font-size: 14px; */
 }
 /* Header Two End */
 
