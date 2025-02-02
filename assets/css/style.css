@@ -60,6 +60,12 @@ Table of content
 /* Google Font Karla  */
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700;800&amp;display=swap');
+
+
+@font-face {
+    font-family: Bentley;
+    src: url(../font/Bentley\ FREE.ttf);
+}
 /*  General Style  */
 *,
 p,
@@ -99,7 +105,7 @@ section{
 }
 input,
 button{
-    font-family: 'Karla', sans-serif;
+    font-family: 'Bricolage Grotesque', sans-serif;
 }
 img {
   vertical-align: top;
