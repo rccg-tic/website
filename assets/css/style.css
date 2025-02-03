@@ -714,6 +714,9 @@ ul.meta li:nth-child(1):before {
 .social-medias ul li a.insta {
     background-color: #d221cc;
 }
+.social-medias ul li a.threads {
+    background-color: #000000;
+}
 .social-medias ul li a.utube {
     background-color: #e20e13;
 }
@@ -1306,7 +1309,7 @@ button.scrollTopStick.active {
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > a:before {
     content: "";
-    background-image: url('../images/down-arrow.svg');
+    background-image: url('../images/down-arro.svg');
     background-repeat: no-repeat;
     position: absolute;
     top: 60%;
@@ -1319,7 +1322,7 @@ button.scrollTopStick.active {
     height: 10px;
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > a:hover:before{
-    background-image: url('../images/down-arrow-clr.svg');
+    background-image: url('../images/down-arro.svg');
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > ul.sub-menu:before{
     content: "";
