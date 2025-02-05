@@ -780,6 +780,25 @@ ul.meta li:nth-child(1):before {
       -moz-transform: rotate(0);
       -o-transform: rotate(0);
 }
+
+/* Hide carousel navigation arrows */
+.instagram-media ._6CZji {
+    display: none !important;
+}
+
+/* Hide carousel dots */
+.instagram-media ._9zmPI {
+    display: none !important;
+}
+
+/* Ensure only the first image is visible */
+.instagram-media ._6S0lP {
+    display: none !important;
+}
+.instagram-media ._6S0lP:first-child {
+    display: block !important;
+}
+
 /*Loader Start*/
 .page-loaded .preloader {
   top: 100%;
