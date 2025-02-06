@@ -91,6 +91,10 @@ figure{
     font-family: "BricolageGrotesque" !important;
 }
 
+.instagram-media.instagram-media-rendered{
+    margin: 13px auto !important;
+}
+
 body{
     /* font-family: 'Karla', sans-serif; */
     padding: 0 !important;
