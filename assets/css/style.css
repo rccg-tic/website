@@ -72,6 +72,23 @@ Table of content
     src: url(../font/ROCK.TTF);
 }
 /*  General Style  */
+@font-face {
+    font-family: "BricolageGrotesque";
+    font-weight: 500;
+    src: url("../fonts/BricolageGrotesque/BricolageGrotesque-Regular-BF648bd57899c78.ttf");
+}
+@font-face {
+    font-family: "BricolageGrotesque-Light";
+    font-weight: 100;
+    src: url("../fonts/BricolageGrotesque/BricolageGrotesque-Light-BF648bd57867903.otf");
+}
+
+
+@font-face {
+    font-family: "bently";
+    src: url("../fonts/bently/Bentley\ FREE.ttf");
+}
+
 *,
 p,
 h1,
@@ -83,9 +100,15 @@ h6,
 figure{
     padding: 0;
     margin: 0;
+    font-family: "BricolageGrotesque" !important;
 }
+
 body{
-    font-family: 'Bricolage Grotesque', sans-serif;
+    /* font-family: 'Karla', sans-serif; */
+    padding: 0 !important;
+}
+.bently-font{
+    font-family: 'bently', sans-serif !important;
     padding: 0 !important;
 }
 html {
@@ -303,6 +326,9 @@ table {
 }
 .text-white{
     color: white;
+}
+.hero-data .text-white{
+    /* color: #0c0641 !important; */
 }
 .mobile-nav .donation a.cart img {
     width: 25px;
@@ -700,6 +726,9 @@ ul.meta li:nth-child(1):before {
 .social-medias ul li a.insta {
     background-color: #d221cc;
 }
+.social-medias ul li a.threads {
+    background-color: #000000;
+}
 .social-medias ul li a.utube {
     background-color: #e20e13;
 }
@@ -763,6 +792,25 @@ ul.meta li:nth-child(1):before {
       -moz-transform: rotate(0);
       -o-transform: rotate(0);
 }
+
+/* Hide carousel navigation arrows */
+.instagram-media ._6CZji {
+    display: none !important;
+}
+
+/* Hide carousel dots */
+.instagram-media ._9zmPI {
+    display: none !important;
+}
+
+/* Ensure only the first image is visible */
+.instagram-media ._6S0lP {
+    display: none !important;
+}
+.instagram-media ._6S0lP:first-child {
+    display: block !important;
+}
+
 /*Loader Start*/
 .page-loaded .preloader {
   top: 100%;
@@ -1037,8 +1085,8 @@ button.scrollTopStick.active {
 }
 .top-bar {
     padding: 15px 0;
-    border-bottom: 5px solid #0c0641;
-    background-color: #4232d8;
+    /* border-bottom: 5px solid #0c0641; */
+    /* background-color: #4232d8; */
 }
 .top-bar .row{
     align-items: center;
@@ -1111,7 +1159,9 @@ button.scrollTopStick.active {
 }
 .desktop-nav nav{
     margin-top: 10px;
-    background-color: #ffffff;
+    background-color: #ffffff8c;
+    padding: 0 10px;
+    backdrop-filter: blur(20px);
     position: relative;
     justify-content: space-between;
 }
@@ -1121,14 +1171,19 @@ button.scrollTopStick.active {
     width: 55px;
     height: 100%;
     position: absolute;
-    background-color: #ffffff;
+    background-color: #ffffff8c;
+    backdrop-filter: blur(20px);
     top: 0;
 }
 .desktop-nav nav:before{
-    left: -55px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    left: -50px;
 }
 .desktop-nav nav:after{
     right: -55px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
 }
 .desktop-nav .logo,
 .desktop-nav .donation {
@@ -1285,7 +1340,7 @@ button.scrollTopStick.active {
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > a:before {
     content: "";
-    background-image: url('../images/down-arrow.svg');
+    background-image: url('../images/down-arro.svg');
     background-repeat: no-repeat;
     position: absolute;
     top: 60%;
@@ -1298,7 +1353,7 @@ button.scrollTopStick.active {
     height: 10px;
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > a:hover:before{
-    background-image: url('../images/down-arrow-clr.svg');
+    background-image: url('../images/down-arro.svg');
 }
 .desktop-nav nav .nav-bar > ul > li.menu-item-has-children > ul.sub-menu:before{
     content: "";
@@ -1592,7 +1647,7 @@ button.scrollTopStick.active {
 .hero-data h1,
 .blesso_banner_content_shape h1{
     font-size: 80px;
-    line-height: 82px;
+    /* line-height: 82px; */
     font-weight: bold;
 }
 .hero-data p,
@@ -1728,6 +1783,16 @@ button.scrollTopStick.active {
     height: 100%;
     object-fit: cover;
 }
+
+.hero-two .backdrop{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(#0000004b, #000000);
+}
+
 .hero-two .hero-data{
     position: absolute;
     top: 50%;
@@ -1736,7 +1801,7 @@ button.scrollTopStick.active {
     -webkit-transform: translate(-50%, -50%);
     -moz-transform: translate(-50%, -50%);
     -o-transform: translate(-50%, -50%);
-    height: 0;
+    height: 200px;
     width: 100%;
 }
 .hero-2-shape.img-moving {
@@ -1747,8 +1812,10 @@ button.scrollTopStick.active {
     z-index: -1;
 }
 .hero-two .hero-data h1 {
-    font-size: 120px;
-    line-height: 55px;
+    /* font-size: 120px; */
+    max-width: 800px;
+    margin: auto;
+    line-height: 80px;
     margin-bottom: 50px;
 }
 .hero-two .hero-data p {
@@ -3776,7 +3843,7 @@ img.sideimage {
 }
 .our-ministries .ministry:before{
     content: "";
-    background-image: url('../images/ministry-bg.webp');
+    background-image: url('../images/ministry-bg.png');
     background-repeat: no-repeat;
     position: absolute;
     top: 0;
