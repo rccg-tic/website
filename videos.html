@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Title -->
-    <title>RCCG - The Inspiration Centre</title>
+    <title>RCCG TIC || Videos</title>
     <!-- Bootstrap -->
     <link
       rel="stylesheet"
@@ -18,7 +18,7 @@
     <link
       rel="icon"
       type="image/x-icon"
-      href="assets/images/pastor-icon.webp"
+      href="assets/images/banner-logo.png"
     />
     <!-- Slick Slider -->
     <link rel="stylesheet" type="text/css" href="assets/css/slick.css" />
@@ -34,13 +34,102 @@
     <link rel="stylesheet" type="text/css" href="assets/css/color.css" />
     <!-- Responsive -->
     <link rel="stylesheet" type="text/css" href="assets/css/responsive.css" />
+
+    <style media="screen">
+      /*--============= Video Gallery Starts ============--*/
+      .vgallery_container {
+      max-width: 1200px;
+      margin: 100px auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 20px;
+      }
+
+      .main-video-container {
+      flex: 1 1 700px;
+      border-radius: 5px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      background-color: #fff;
+      padding: 15px;
+      }
+
+      .main-video-container iframe {
+      width: 100%;
+      height: 400px;
+      border-radius: 5px;
+      }
+
+      .main-vid-title {
+      font-size: 20px;
+      color: #020210;
+      margin-top: 10px;
+      }
+
+      .video-list-container {
+      flex: 1 1 350px;
+      height: 485px;
+      overflow-y: auto;
+      border-radius: 5px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      background-color: #fff;
+      padding: 15px;
+      }
+
+      .video-list-container::-webkit-scrollbar {
+      width: 10px;
+      }
+
+      .video-list-container::-webkit-scrollbar-thumb {
+      background-color: #020210;
+      border-radius: 5px;
+      }
+
+      .list {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 10px;
+      background-color: #eee;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      transition: background-color 0.3s;
+      }
+
+      .list:hover {
+      background-color: #ddd;
+      }
+
+      .list.active {
+      background-color: #020210;
+      }
+
+      .list.active .list-title {
+      color: #fff;
+      }
+
+      .list-thumbnail {
+      width: 100px;
+      border-radius: 5px;
+      }
+
+      .list-title {
+      font-size: 17px;
+      color: #020210;
+      }
+
+/*--============ Video Gallery Ends ============--*/
+
+  </style>
+
   </head>
 
   <body>
 
 
 	<!-- Loader Start -->
-	<!-- <div class="preloader" id="preloader">
+	<div class="preloader" id="preloader">
 		<svg viewBox="0 0 1920 1080" preserveAspectRatio="none" version="1.1">
 			<path
 				d="M0,0 C305.333333,0 625.333333,0 960,0 C1294.66667,0 1614.66667,0 1920,0 L1920,1080 C1614.66667,1080 1294.66667,1080 960,1080 C625.333333,1080 305.333333,1080 0,1080 L0,0 Z">
@@ -51,7 +140,7 @@
 			<figure><img src="assets/images/icon-wh.png" alt="Image" /></figure>
 			<small>Loading</small>
 		</div>
-	</div> -->
+	</div>
 	<!-- Loader End -->
 
 
@@ -61,18 +150,6 @@
       <div class="top-bar">
         <div class="container">
           <div class="row">
-            <!-- <div class="col-lg-9">
-
-						<ul class="login">
-
-							<li><a href="JavaScript:void(0)"><img src="assets/images/user-profile.svg" alt="User Profile">Login or Register</a></li>
-
-							<li><a href="JavaScript:void(0)"><img src="assets/images/bell.svg" alt="Bell">One in Christ Jesus, engaged in parent’s mission, empowered by the Spirit.</a></li>
-
-						</ul>
-
-					</div> -->
-
             <div class="col-lg-11 offset-1">
               <ul class="social-medias">
                 <li>
@@ -275,28 +352,65 @@
             <div class="container">
     
                 <div class="row">
-    
-    <!--  -->
-                    <div class="content w-85 m-auto">
-    
-    
-                        <!--  -->
-                        <div class="event-video position-relative">
-    
-                            <img class="img-fluid w-100" src="https://i.ytimg.com/vi/82boCD7bioA/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGHIgSSg9MA8=&rs=AOn4CLBO0PrXbtfkdKDo4vcUyNBXEKCKzQ" alt="event-video">
-    
-                            <a data-fancybox="" href="https://youtu.be/82boCD7bioA?si=9wVTViRCqmZAqq7I" class="flex-all rounded-circle theme-bg-clr tcenter pulse-anim">
-    
-                                <svg id="play-btgggngdffdsf" enable-background="new 0 0 494.942 494.942" viewBox="0 0 494.942 494.942" xmlns="http://www.w3.org/2000/svg"><path d="m35.353 0 424.236 247.471-424.236 247.471z"></path></svg>
-    
-                            </a>
-    
-                        </div>
-    <!--  -->
-                    
-    
+                  <div class="vgallery_container">
+                    <!-- Main Video Display -->
+                    <div class="main-video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/S5PrrdFWh2g" 
+                            frameborder="0" 
+                            allowfullscreen 
+                            class="main-video">
+                        </iframe>
+                        <h3 class="main-vid-title">Current Video Title</h3>
                     </div>
-    <!--  -->
+                
+                    <!-- Video List -->
+                    <div class="video-list-container">
+                        <!-- Example for YouTube -->
+                        <div class="list active" data-src="https://www.youtube.com/embed/S5PrrdFWh2g" data-title="TIC VIDEO - 1">
+                            <img src="https://img.youtube.com/vi/S5PrrdFWh2g/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 1</h3>
+                        </div>
+                
+                        <!-- Add more videos -->
+                        <div class="list" data-src="https://www.youtube.com/embed/ckkgCwR_8bg" data-title="TIC VIDEO - 2">
+                            <img src="https://img.youtube.com/vi/ckkgCwR_8bg/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 2</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 3">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 3</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 4">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 4</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 5">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 5</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 6">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 6</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 7">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 7</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 8">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 8</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 9">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 9</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 10">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 10</h3>
+                        </div>
+                    </div>
+                  </div>
                 </div>
     
             </div>
@@ -336,122 +450,134 @@
 
     <!-- Footer One Start -->
 
-    <footer class="gap footer-one no-bottom green-overlay">
+        <footer class="gap footer-one no-bottom green-overlay">
       <div
         class="parallax"
         style="background-image: url(assets/images/footer-bg.webp)"
       ></div>
-
+    
       <div class="container">
         <div class="row part-one">
-          <div class="col-lg-3 col-md-6 col-sm-12">
-            <a href="index.html">
-              <img
-                class="footer-logo"
-                src="assets/images/logo-w.png"
-                alt="footer logo"
-              />
-            </a>
-
-            <p class="text-white">
-              901-947 South Ripple Creek Drive, Houston, TX 77057, USA
-            </p>
-
-            <div class="footer-contact">
-              <p class="text-white">
-                <span class="theme-clr">Telephone:</span> +1 555 1234
-              </p>
-
-              <p class="text-white">
-                <span class="theme-clr">Fax:</span> +1 555 4444
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 col-sm-12">
-            <h2 class="text-white">Quick Links</h2>
-
-            <ul class="quick-links">
-              <li><a href="sermons.html">Sermons & Exhortations</a></li>
-
-              <li><a href="our-ministries.html">Our Ministries</a></li>
-
-              <li><a href="events.html">Our Events</a></li>
-
-              <li><a href="sermons.html">Sermons & Exhortations</a></li>
-
-              <li><a href="pastor-detail.html">Volunteers</a></li>
-
-              <li><a href="event-detail.html">Domestic Violence</a></li>
-            </ul>
-          </div>
-
-          <div class="col-lg-4 col-md-6 col-sm-12">
-            <h2 class="text-white">Recent News</h2>
-
-            <ul class="footer-events">
-              <li>
-                <figure>
-                  <img src="assets/images/f-event-2.webp" alt="Event Image" />
-                </figure>
-
-                <div>
-                  <a href="event-detail.html"
-                    >Domestic Violence and Impact on Ministry</a
-                  >
-
-                  <p class="post-date">Thrusday, june 4, 2021</p>
-                </div>
-              </li>
-
-              <li>
-                <figure>
-                  <img src="assets/images/f-event.webp" alt="Event Image 2" />
-                </figure>
-
-                <div>
-                  <a href="event-detail.html"
-                    >Support Groups: May the God Be with</a
-                  >
-
-                  <p class="post-date">Thrusday, june 4, 2021</p>
-                </div>
-              </li>
-            </ul>
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <a href="index.html">
+          <img
+            class="footer-logo"
+            src="assets/images/logo-w.png"
+            alt="footer logo"
+          />
+          </a>
+    
+          <p class="text-white">
+          <a href="#" style="color: #fff;">RCCG The Inspiration Centre, Behind Car park B, Tree of Life, RCCG Camp</a> 
+          </p>
+    
+          <div class="footer-contact">
+          <p class="text-white">
+            <span class="theme-clr">Telephone:</span> <a href="tel:+234123456789" style="color: #fff;">+234123456789</a> 
+          </p>
+    
+          <p class="text-white">
+            <span class="theme-clr">Email:</span> <a href="mailto:rccgtic@gmail.com" style="color: #fff;">rccgtic@gmail.com</a> 
+          </p>
           </div>
         </div>
-
+    
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <h2 class="text-white">Quick Links</h2>
+    
+          <ul class="quick-links">
+          <li><a href="sermons.html">About TIC</a></li>
+    
+          <li><a href="our-ministries.html">TIC Ministries</a></li>
+    
+          <li><a href="sermons.html">Sermons</a></li>
+     
+          <li><a href="events.html">Our Events</a></li>
+    
+          <li><a href="gallery.html">Gallery</a></li>
+    
+          <li><a href="videos.html">Videos</a></li>
+    
+          <li><a href="contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+    
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <h2 class="text-white">Recent Events</h2>
+    
+          <ul class="footer-events">
+          <li>
+            <figure>
+            <img src="assets/images/f-event-2.webp" alt="Event Image" />
+            </figure>
+    
+            <div>
+            <a href="event-detail.html"
+              >Flames of Worship</a
+            >
+    
+            <p class="post-date">Sunday, February 9, 2025</p>
+            </div>
+          </li>
+    
+          <li>
+            <figure>
+            <img src="assets/images/f-event.webp" alt="Event Image 2" />
+            </figure>
+    
+            <div>
+            <a href="event-detail.html">Alone with God</a>
+    
+            <p class="post-date">Wednesday, February 5, 2025</p>
+            </div>
+          </li>
+          </ul>
+        </div>
+        </div>
+    
         <div class="copy-right">
-          <div class="social">
-            <ul class="social-medias">
-              <li>
-                <a href="JavaScript:void(0)"
-                  ><img src="assets/images/facebook.svg" alt="facebook"
-                /></a>
-              </li>
-
-              <li>
-                <a href="JavaScript:void(0)"
-                  ><img src="assets/images/twitter.svg" alt="twitter"
-                /></a>
-              </li>
-
-              <li>
-                <a href="JavaScript:void(0)"
-                  ><img src="assets/images/instagram.svg" alt="instagram"
-                /></a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="footer-rights">
-            <p class="text-white">
-              © Copyright <span>2021 Blesso</span>. All Rights Reserved.
-            </p>
-          </div>
+        <div class="social">
+          <ul class="social-medias">
+            <li>
+            <a href="JavaScript:void(0)"
+              ><img src="assets/images/facebook.svg" alt="facebook"
+            /></a>
+            </li>
+    
+            <li>
+            <a href="JavaScript:void(0)"
+              ><img src="assets/images/instagram.svg" alt="instagram"
+            /></a>
+            </li>
+    
+            <li>
+            <a href="JavaScript:void(0)"
+              ><img src="assets/images/threads.png" alt="threads"
+            /></a>
+            </li>
+    
+            <li>
+            <a href="JavaScript:void(0)"
+              ><img src="assets/images/twitter.svg" alt="twitter"
+            /></a>
+            </li>
+    
+            <li>
+            <a href="JavaScript:void(0)"
+              ><img src="assets/images/youtube.png" alt="youtube"
+            /></a>
+            </li>
+          </ul>
+        </div>
+    
+        <div class="footer-rights">
+          <p class="text-white">
+          © Copyright <span>2025 RCCG TIC </span>. All Rights Reserved.
+          </p>
+        </div>
         </div>
       </div>
-    </footer>
+        </footer>
 
     <!-- Footer One End -->
 
@@ -555,7 +681,30 @@
     <!-- Custom Js -->
     <script src="assets/js/custom.js"></script>
 
+    <script>
 
+        document.addEventListener("DOMContentLoaded", () => {
+            const mainVideo = document.querySelector(".main-video-container iframe");
+            const mainTitle = document.querySelector(".main-vid-title");
+            const videoList = document.querySelectorAll(".video-list-container .list");
+
+            videoList.forEach((video) => {
+                video.addEventListener("click", () => {
+                    // Remove active class from all videos
+                    videoList.forEach((v) => v.classList.remove("active"));
+
+                    // Set active class to the clicked video
+                    video.classList.add("active");
+
+                    // Change the main video source and title
+                    mainVideo.src = video.getAttribute("data-src");
+                    mainTitle.textContent = video.getAttribute("data-title");
+                });
+            });
+        });
+
+
+    </script>
 
 
   </body>

@@ -4563,7 +4563,7 @@ ul.author-s-medias{
     content: "";
     width: 250px;
     height: 500px;
-    background-color: white;
+    background-color: #ffffff00;
     position: absolute;
     top: -10px;
     right: 10px;
@@ -4920,6 +4920,7 @@ a.next-slide.nav-active {
     -o-transform: translateY(-50%);
     left: -13px;
 }
+
 .res-log {
     margin-bottom: 30px;
 }
