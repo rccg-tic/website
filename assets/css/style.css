@@ -103,6 +103,10 @@ figure{
     font-family: "BricolageGrotesque" !important;
 }
 
+.instagram-media.instagram-media-rendered{
+    margin: 13px auto !important;
+}
+
 body{
     /* font-family: 'Karla', sans-serif; */
     padding: 0 !important;
@@ -1161,11 +1165,12 @@ button.scrollTopStick.active {
     margin-top: 10px;
     background-color: #ffffff8c;
     padding: 0 10px;
+    border-radius: 20px;
     backdrop-filter: blur(20px);
     position: relative;
     justify-content: space-between;
 }
-.desktop-nav nav:before,
+/* .desktop-nav nav:before,
 .desktop-nav nav:after{
     content: "";
     width: 55px;
@@ -1174,8 +1179,8 @@ button.scrollTopStick.active {
     background-color: #ffffff8c;
     backdrop-filter: blur(20px);
     top: 0;
-}
-.desktop-nav nav:before{
+} */
+/* .desktop-nav nav:before{
     border-top-left-radius: 50px;
     border-bottom-left-radius: 50px;
     left: -50px;
@@ -1184,11 +1189,12 @@ button.scrollTopStick.active {
     right: -55px;
     border-top-right-radius: 50px;
     border-bottom-right-radius: 50px;
-}
+} */
 .desktop-nav .logo,
 .desktop-nav .donation {
     position: relative;
     z-index: 5;
+    padding: 0 50px;
 }
 .desktop-nav .donation{
     display: flex;
