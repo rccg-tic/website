@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html lang="zxx">
+
+
+
+<head>
+
+	<!-- Meta Options -->
+
+	<meta charset="utf-8">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+
+	<!-- Title -->
+
+	<title>Donation Page</title>
+
+
+
+	<!-- Bootstrap -->
+
+	<link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+
+
+	<!-- Fancy Box -->
+
+	<link rel="stylesheet" href="../assets/css/jquery.fancybox.min.css">
+
+
+	<!-- Animate on scroll -->
+
+	<link rel="stylesheet" type="text/css" href="../assets/css/aos.css">
+
+
+	<!-- Stylesheet -->
+
+	<link rel="stylesheet" type="text/css" href="../assets/css/style.css">
+
+
+
+	<!-- Colors -->
+
+	<link rel="stylesheet" type="text/css" href="../assets/css/color.css">
+
+
+
+	<!-- Responsive -->
+
+	<link rel="stylesheet" type="text/css" href="../assets/css/responsive.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+	<!-- Loader Start -->
+	<div class="preloader" id="preloader">
+		<svg viewBox="0 0 1920 1080" preserveAspectRatio="none" version="1.1">
+			<path
+				d="M0,0 C305.333333,0 625.333333,0 960,0 C1294.66667,0 1614.66667,0 1920,0 L1920,1080 C1614.66667,1080 1294.66667,1080 960,1080 C625.333333,1080 305.333333,1080 0,1080 L0,0 Z">
+			</path>
+		</svg>
+		<div class="inner">
+			<canvas class="progress-bar" id="progress-bar" width="200" height="200"></canvas>
+			<figure><img src="../assets/images/icon-wh.png" alt="Image"></figure>
+			<small>Loading</small>
+		</div>
+		<!-- end inner -->
+	</div>
+
+	<!-- Loader End -->
+
+	<!-- Header One Start -->
+
+	<header></header>
+
+	<!-- Header One Start -->
+
+
+
+	<!-- Banner Start -->
+
+	<section class="banner position-relative">
+
+		<div class="parallax" style="background-image: url(../assets/images/banner.webp);"></div>
+
+		<div class="banner-data text-center">
+
+			<h2 class="text-white font-bold">Donation Page</h2>
+
+			<ul class="flex-all">
+
+				<li><a href="JavaScript:void(0)" class="text-white">Home</a></li>
+
+				<li><a href="JavaScript:void(0)" class="text-white">Donation Page</a></li>
+
+			</ul>
+
+			<img src="../assets/images/banner-logo.png" alt="Banner Logo">
+
+		</div>
+
+	</section>
+
+	<!-- Banner End -->
+
+
+
+	<!-- Donation Page Start -->
+
+	<section class="gap donation-page">
+
+		<div class="container">
+			<div class="row bg-grey">
+				<div class="start-donation w-85 m-auto">
+					<form>
+						<div class="donation-type">
+							<div class="row">
+								<div class="col-lg-4">
+									<span class="heading">What are you giving for?</span>
+									<div class="select_box">
+										<select class="form-select" aria-label="Default select example">
+											<option selected>Giving Type</option>
+											<option value="1">Offering</option>
+											<option value="2">Tithe</option>
+											<option value="3">Donations</option>
+										</select>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="select-amount donation-form">
+							<span class="heading">Select or enter amount</span>
+							<ul class="list-unstyled aos-init aos-animate" data-aos="fade-up" data-aos-duration="1400">
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">200</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">500</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">1,000</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">2,000</span></a>
+
+								</li>
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">5,000</span></a>
+
+								</li>
+								<li><a class="donating" href="JavaScript:void(0)">Custom Amount</a>
+
+								</li>
+
+							</ul>
+							<div class="custom-donation-amount aos-init aos-animate" data-aos="fade-up"
+								data-aos-duration="1300">
+								<span class="text-white">₦</span>
+								<input class="donated_amount" type="number" placeholder="Custom Amount">
+							</div>
+						</div>
+						<div class="payment-method">
+							<span class="heading">Payment Method</span>
+							<div class="dp-form">
+								<div class="dp-input">
+									<input class="form-check-input" type="radio" name="flexRadioDefault"
+										id="flexRadioDefault1">
+									<label class="form-check-label">
+										Online Transfer
+									</label>
+								</div>
+								<div class="dp-input">
+									<input class="form-check-input" type="radio" name="flexRadioDefault"
+										id="flexRadioDefault1">
+									<label class="form-check-label">
+										Credit Card
+									</label>
+								</div>
+							</div>
+						</div>
+						<div class="personal-info payment-info">
+							<div class="row">
+								<div class="col-lg-6">
+									<div class="form-box">
+										<h3>Personal Information</h3>
+										<div class="col-12">
+											<label>Email Address</label>
+											<input type="email" class="form-control">
+										</div>
+										<div class="col-md-12">
+											<label>Complete Name</label>
+											<input type="text" class="form-control">
+										</div>
+										<div class="col-md-12">
+											<label>Country</label>
+											<select id="country" class="form-select" aria-label="Default select example">
+												<option selected>Loading countries...</option>
+											</select>
+										</div>
+										<div class="row g-3 align-items-end justify-content-between">
+											<div class="col-md-6">
+												<label>State</label>
+												<select id="state" class="form-select" aria-label="Default select example">
+												<option selected>Select a country first</option>
+												</select>
+											</div>
+											<div class="col-md-6">
+												<input type="number" class="form-control" placeholder="Zipcode">
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-6">
+									<div class="form-box">
+										<h3>Payment Information</h3>
+										<div class="col-12">
+											<div class="payment-method pay-through">
+												<div class="dp-form">
+													<div class="dp-input">
+														<input class="form-check-input" type="radio" name="flexRadio"
+															id="flexRadio1">
+														<div>
+															<img src="../assets/images/paypal.webp">
+															<img src="../assets/images/paypal.webp">
+															<img src="../assets/images/paypal.webp">
+															<img src="../assets/images/paypal.webp">
+														</div>
+													</div>
+													<div class="dp-input">
+														<input class="form-check-input" type="radio" name="flexRadio"
+															id="flexRadio1">
+														<div>
+															<img src="../assets/images/paypal.webp">
+															<label class="form-check-label">
+																Paypal
+															</label>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-12">
+											<label>Credit Card Number</label>
+											<input type="number" class="form-control">
+										</div>
+										<div class="col-md-12">
+											<label>CVV</label>
+											<input type="number" class="form-control">
+										</div>
+										<div class="row g-3 align-items-end justify-content-between">
+											<div class="col-md-6">
+												<label>Expiration Date</label>
+												<select class="form-select" aria-label="Default select example">
+													<option selected>Month</option>
+													<option value="1">Jan</option>
+													<option value="2">Feb</option>
+													<option value="3">March</option>
+												</select>
+											</div>
+											<div class="col-md-6">
+												<select class="form-select" aria-label="Default select example">
+													<option selected>Year</option>
+													<option value="1">1995</option>
+													<option value="2">1996</option>
+													<option value="3">1997</option>
+												</select>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="dp-agree">
+								<input class="form-check-input" type="checkbox" name="flexRadioDefault"
+									id="flexRadioDefault1">
+								<label class="form-check-label">
+									Agree to Terms and condition?
+								</label>
+							</div>
+							<div class="total-donation-amount">
+								<h4>Donation Total:</h4>
+								<div class="total_amount">
+									<input class="donated_amount" type="text" disabled>
+								</div>
+							</div>
+							<div class="col-12">
+								<button type="submit" class="theme-btn">Donate Now</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+
+	</section>
+
+	<!-- Donation Page End -->
+
+
+	<!-- Footer One Start -->
+
+	<footer></footer>
+
+	<!-- Footer One End -->
+
+
+
+	<!-- Scroll to top -->
+
+	<button id="scrollTop" class="scrollTopStick"><svg viewBox="0 0 490.523 490.523" fill="#fff" height="15">
+			<path style="fill:#FFC107;"
+				d="M487.411,355.047L252.744,120.38c-4.165-4.164-10.917-4.164-15.083,0L2.994,355.047 c-4.093,4.237-3.976,10.99,0.262,15.083c4.134,3.993,10.687,3.993,14.821,0l227.115-227.115l227.115,227.136 c4.237,4.093,10.99,3.976,15.083-0.261c3.993-4.134,3.993-10.688,0-14.821L487.411,355.047z">
+			</path>
+			<path
+				d="M479.859,373.266c-2.831,0.005-5.548-1.115-7.552-3.115L245.192,143.015L18.077,370.151 c-4.237,4.093-10.99,3.976-15.083-0.262c-3.993-4.134-3.993-10.687,0-14.821l234.667-234.667c4.165-4.164,10.917-4.164,15.083,0 l234.667,234.667c4.159,4.172,4.148,10.926-0.024,15.085C485.388,372.146,482.681,373.265,479.859,373.266z">
+			</path>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+			<g> </g>
+		</svg></button>
+
+	<!-- Donation Modal -->
+	<div class="modal fade donation-model" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
+		tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="staticBackdropLabel">Donate Now</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<div class="donation-data">
+
+						<h2>Stand Up the Church Climate Crisis</h2>
+
+						<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed totam rem ape eaque.</p>
+
+						<div class="donation-form">
+
+							<div class="custom-donation-amount"><span class="text-white">₦</span> <input
+									class="donated_amount" type="number" placeholder="Custom Amount">
+
+							</div>
+
+							<ul class="list-unstyled aos-init aos-animate">
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">5</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">10</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">20</span></a>
+
+								</li>
+
+								<li><a class="donating" href="JavaScript:void(0)">₦<span
+											class="donation_amount">30</span></a>
+
+								</li>
+
+							</ul>
+
+							<a class="theme-btn" href="JavaScript:void(0)">Donate Now</a>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Jquery -->
+
+	<script src="../assets/js/jquery.min.js"></script>
+
+	<!-- Fancybox Js -->
+
+	<script src="../assets/js/jquery.fancybox.min.js"></script>
+
+
+	<!-- Bootstrap Js -->
+
+	<script src="../assets/js/bootstrap.min.js"></script>
+
+
+	<!-- Animate on scroll Js -->
+
+	<script src="../assets/js/aos.js"></script>
+
+	  <!-- Bootstrap JS -->
+	  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+	<!-- Custom Js -->
+
+	<script src="../assets/js/custom.js"></script>
+	<!-- Template Js -->
+	
+  	<script src="../assets/js/reuse.js"></script>
+
+	  <script>
+		// Fetch countries from REST Countries API
+		async function fetchCountries() {
+		  const countryDropdown = document.getElementById("country");
+		  try {
+			const response = await fetch("https://restcountries.com/v3.1/all");
+			const countries = await response.json();
+	
+			// Clear the default "Loading" option
+			countryDropdown.innerHTML = "<option selected>Select Country</option>";
+	
+			// Populate the country dropdown
+			countries.forEach(country => {
+			  const option = document.createElement("option");
+			  option.value = country.cca2; // Use country code as the value
+			  option.textContent = country.name.common; // Use country name as the display text
+			  countryDropdown.appendChild(option);
+			});
+		  } catch (error) {
+			console.error("Error fetching countries:", error);
+			countryDropdown.innerHTML = "<option selected>Error loading countries</option>";
+		  }
+		}
+	
+		// Fetch states based on the selected country (mock API example)
+		async function fetchStates(countryCode) {
+		const stateDropdown = document.getElementById("state");
+		stateDropdown.innerHTML = "<option selected>Loading states...</option>";
+
+		// GeoNames API endpoint for states
+		const geoNamesUrl = `http://api.geonames.org/childrenJSON?geonameId=${countryCode}&username=rccgtic1`;
+
+		try {
+			const response = await fetch(geoNamesUrl);
+			const data = await response.json();
+
+			// Clear the default "Loading" option
+			stateDropdown.innerHTML = "<option selected>Select State</option>";
+
+			// Populate the state dropdown
+			data.geonames.forEach(state => {
+			const option = document.createElement("option");
+			option.value = state.geonameId; // Use state ID as the value
+			option.textContent = state.name; // Use state name as the display text
+			stateDropdown.appendChild(option);
+			});
+		} catch (error) {
+			console.error("Error fetching states:", error);
+			stateDropdown.innerHTML = "<option selected>Error loading states</option>";
+		}
+		}
+	
+		// Event listener for country dropdown
+		document.getElementById("country").addEventListener("change", function () {
+		  const selectedCountryCode = this.value;
+		  if (selectedCountryCode) {
+			fetchStates(selectedCountryCode); // Fetch states for the selected country
+		  } else {
+			document.getElementById("state").innerHTML = "<option selected>Select a country first</option>";
+		  }
+		});
+	
+		// Fetch countries when the page loads
+		fetchCountries();
+	  </script>
+
+</body>
+
+</html>

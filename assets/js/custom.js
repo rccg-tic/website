@@ -542,57 +542,6 @@ if ($(".slider-causes-of-church")[0]){
 
 
 
-    // C-Slider
-
-       
-    if ($(".c-slider")[0]){
-        $('.c-slider').slick({
-
-            slidesToShow: 1,
-
-            slidesToScroll: 1,
-
-            arrows: false,
-
-            dots: false,
-
-            draggable: false,
-
-            waitForAnimate: true,
-
-             lazyLoad: 'ondemand',
-
-             fade: false,
-
-             speed: 30000
-
-        });
-    }
-
-
-
-
-    // C-Slider
-
-    $('.next-slide').on('click', function() {
-
-      var img_src = "";
-
-      $('.next-slide.nav-active').removeClass('nav-active');
-
-      $(this).addClass('nav-active');
-
-      img_src = $(this).html();
-
-      $('.slider-main-img').html(img_src);
-
-
-
-      var slideno = $(this).data('slide');
-
-      $('.c-slider').slick('slickGoTo', slideno - 1, true);
-
-    });
 
     // pd-gallery
     $('.li-pd-imgs').on('click', function() {
@@ -792,10 +741,6 @@ if ($(".slider-causes-of-church")[0]){
 
 
 
-
-
-
-
     // // Scroll Top
 
       window.onscroll = function(){
@@ -888,98 +833,34 @@ if ($(".slider-causes-of-church")[0]){
 
         });
 
-// get help from here https://www.geeksforgeeks.org/how-to-download-file-using-javascript-jquery/
 
         // Sermon Media End
 
-
-        $(document).ready(function(){
-
-          // Header
-
-
-
-        var new_scroll_position = 0;
-
-        var last_scroll_position;
-
-        var header = document.getElementById("stickyHeader");
-
-
-
-        window.addEventListener('scroll', function(e) {
-
-        last_scroll_position = window.scrollY;
-
-
-
-        // Scrolling down
-
-        if (new_scroll_position < last_scroll_position && last_scroll_position > 100) {
-
-          // header.removeClass('slideDown').addClass('slideUp');
-
-          header.classList.remove("slideDown");
-
-          header.classList.add("slideUp");
-
-
-
-        // Scroll top
-
-        } 
-
-        else if (last_scroll_position < 100) {
-
-          header.classList.remove("slideDown");
-
-        } 
-
-        else if (new_scroll_position > last_scroll_position) {
-
-          header.classList.remove("slideUp");
-
-          header.classList.add("slideDown");
-
-        }
-
-
-
-          new_scroll_position = last_scroll_position;
-
-        });
-
-        // Responsive header menu
-
-        $('.mobile-nav .menu-item-has-children a').on('click', function() {
-
-          $(this).parent().toggleClass('active');
-
-        }); 
-
-
-
-        $('#nav-icon4').click(function(){
-
-            $(this).toggleClass('open');
-
-            $('#mobile-nav').toggleClass('open');
-
-        });
-
-
-
-        $('#res-cross').click(function(){
-
-            $('#mobile-nav').removeClass('open');
-
-            $('#nav-icon4').removeClass('open')
-
-        });
-
-        
-
-});
+        document.addEventListener("headerLoaded", function () {
+          var new_scroll_position = 0;
+          var last_scroll_position;
+          var header = document.getElementById("stickyHeader");
+      
+          if (!header) {
+              console.error("Sticky header not found!");
+              return;
+          }
+      
+          $(window).on("scroll", function () {
+              last_scroll_position = window.scrollY;
+      
+              if (new_scroll_position < last_scroll_position && last_scroll_position > 100) {
+                  $(header).removeClass("slideDown").addClass("slideUp");
+              } else if (last_scroll_position < 100) {
+                  $(header).removeClass("slideDown");
+              } else if (new_scroll_position > last_scroll_position) {
+                  $(header).removeClass("slideUp").addClass("slideDown");
+              }
+      
+              new_scroll_position = last_scroll_position;
+          });
+      });
+      
 
 
     // Audio Player Start

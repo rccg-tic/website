@@ -262,7 +262,7 @@ ul.church-list li:before {
     -webkit-transform: translateY(-50%);
     -moz-transform: translateY(-50%);
     -o-transform: translateY(-50%);
-    left: -35px;
+    left: -50px;
 }
 ul.check-list li:before{
     background-image: url('../images/checked.svg');
@@ -271,7 +271,7 @@ ul.heart-list li:before{
     background-image: url('../images/heart-list.svg');
 }
 ul.church-list li:before{
-    background-image: url('../images/church-list.webp');
+    background-image: url('../images/church-list.png');
 }
 table {
     caption-side: bottom;
@@ -1332,7 +1332,7 @@ button.scrollTopStick.active {
     position: relative;
 }
 .desktop-nav nav .nav-bar > ul > li {
-    padding: 40px 0;
+    padding: 25px 0;
     position: relative;
 }
 .desktop-nav nav .nav-bar ul > li.menu-item-has-children ul.sub-menu {
@@ -2574,10 +2574,10 @@ img.sideimage {
     margin-bottom: 12px;
 }
 .footer-one ul.quick-links li::before {
-    content: url('../images/arrow-right.svg');
+    content: url('../images/arrow-right.png');
     width: 12px;
     position: absolute;
-    left: -20px;
+    left: -30px;
     top: 50%;
     transform: translateY(-50%);
     -webkit-transform: translateY(-50%);
@@ -2620,7 +2620,7 @@ img.sideimage {
     margin-top: 7px;
 }
 .footer-one ul.footer-events li p.post-date:before{
-    content: url('../images/calendar-clr.svg');
+    content: url('../images/calendar-cl1.png');
     width: 20px;
     height: 20px;
     position: absolute;
@@ -2855,7 +2855,7 @@ img.sideimage {
 }
 .pastor .meta:before {
     content: "";
-    background-image: url('../images/pastor-icon.webp');
+    background-image: url('../images/pastor-icon.png');
     background-repeat: no-repeat;
     position: absolute;
     width: 60px;
@@ -4919,6 +4919,12 @@ a.next-slide.nav-active {
     -moz-transform: translateY(-50%);
     -o-transform: translateY(-50%);
     left: -13px;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #4232d8; /* Change to your preferred color */
+    text-decoration: underline; /* Optional */
 }
 
 .res-log {

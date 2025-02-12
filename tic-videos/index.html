@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html lang="zxx">
+  <head>
+    <!-- Meta Options -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title -->
+    <title>RCCG TIC || Videos</title>
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/css/bootstrap.min.css"
+    />
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/images/banner-logo.png"
+    />
+    <!-- Slick Slider -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/slick.css" />
+    <!-- Animate -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/animate.min.css" />
+    <!-- Animate on scroll -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/aos.css" />
+    <!-- Fancy Box -->
+    <link rel="stylesheet" href="../assets/css/jquery.fancybox.min.css" />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/style.css" />
+    <!-- Colors -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/color.css" />
+    <!-- Responsive -->
+    <link rel="stylesheet" type="text/css" href="../assets/css/responsive.css" />
+
+    <style media="screen">
+      /*--============= Video Gallery Starts ============--*/
+      .vgallery_container {
+      max-width: 1200px;
+      margin: 100px auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 20px;
+      }
+
+      .main-video-container {
+      flex: 1 1 700px;
+      border-radius: 5px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      background-color: #fff;
+      padding: 15px;
+      }
+
+      .main-video-container iframe {
+      width: 100%;
+      height: 400px;
+      border-radius: 5px;
+      }
+
+      .main-vid-title {
+      font-size: 20px;
+      color: #020210;
+      margin-top: 10px;
+      }
+
+      .video-list-container {
+      flex: 1 1 350px;
+      height: 485px;
+      overflow-y: auto;
+      border-radius: 5px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      background-color: #fff;
+      padding: 15px;
+      }
+
+      .video-list-container::-webkit-scrollbar {
+      width: 10px;
+      }
+
+      .video-list-container::-webkit-scrollbar-thumb {
+      background-color: #020210;
+      border-radius: 5px;
+      }
+
+      .list {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 10px;
+      background-color: #eee;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      transition: background-color 0.3s;
+      }
+
+      .list:hover {
+      background-color: #ddd;
+      }
+
+      .list.active {
+      background-color: #020210;
+      }
+
+      .list.active .list-title {
+      color: #fff;
+      }
+
+      .list-thumbnail {
+      width: 100px;
+      border-radius: 5px;
+      }
+
+      .list-title {
+      font-size: 17px;
+      color: #020210;
+      }
+
+/*--============ Video Gallery Ends ============--*/
+
+  </style>
+
+  </head>
+
+  <body>
+
+
+	<!-- Loader Start -->
+	<div class="preloader" id="preloader">
+		<svg viewBox="0 0 1920 1080" preserveAspectRatio="none" version="1.1">
+			<path
+				d="M0,0 C305.333333,0 625.333333,0 960,0 C1294.66667,0 1614.66667,0 1920,0 L1920,1080 C1614.66667,1080 1294.66667,1080 960,1080 C625.333333,1080 305.333333,1080 0,1080 L0,0 Z">
+			</path>
+		</svg>
+		<div class="inner">
+			<canvas class="progress-bar" id="progress-bar" width="200" height="200"></canvas>
+			<figure><img src="../assets/images/icon-wh.png" alt="Image" /></figure>
+			<small>Loading</small>
+		</div>
+	</div>
+	<!-- Loader End -->
+
+
+
+  
+    <!-- Header One Start -->
+
+    <header></header>
+  
+    <!-- Header One Start -->
+
+
+    <!-- Hero One here -->
+
+    
+
+
+    <section class="banner position-relative">
+
+		<div class="parallax" style="background-image: url(../assets/images/banner.webp);"></div>
+
+			<div class="banner-data text-center">
+
+				<h2 class="text-white font-bold">Videos</h2>
+
+				<ul class="flex-all">
+
+					<li><a href="../" class="text-white">Home</a></li>
+
+					<li><a href="JavaScript:void(0)" class="text-white">Videos</a></li>
+
+				</ul>
+
+				<img src="../assets/images/banner-logo.png" alt="Banner Logo">
+
+			</div>
+
+	</section>
+
+    	<!-- Church Memories Start -->
+
+        <section class="gap event-detail">
+
+            <div class="container">
+    
+                <div class="row">
+                  <div class="vgallery_container">
+                    <!-- Main Video Display -->
+                    <div class="main-video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/S5PrrdFWh2g" 
+                            frameborder="0" 
+                            allowfullscreen 
+                            class="main-video">
+                        </iframe>
+                        <h3 class="main-vid-title">Current Video Title</h3>
+                    </div>
+                
+                    <!-- Video List -->
+                    <div class="video-list-container">
+                        <!-- Example for YouTube -->
+                        <div class="list active" data-src="https://www.youtube.com/embed/S5PrrdFWh2g" data-title="TIC VIDEO - 1">
+                            <img src="https://img.youtube.com/vi/S5PrrdFWh2g/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 1</h3>
+                        </div>
+                
+                        <!-- Add more videos -->
+                        <div class="list" data-src="https://www.youtube.com/embed/ckkgCwR_8bg" data-title="TIC VIDEO - 2">
+                            <img src="https://img.youtube.com/vi/ckkgCwR_8bg/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 2</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 3">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 3</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 4">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 4</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 5">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 5</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 6">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 6</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 7">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 7</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 8">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 8</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 9">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 9</h3>
+                        </div>
+                        <div class="list" data-src="https://www.youtube.com/embed/1AO-lYFXB_8" data-title="TIC VIDEO - 10">
+                            <img src="https://img.youtube.com/vi/1AO-lYFXB_8/0.jpg" class="list-thumbnail" alt="tic-video">
+                            <h3 class="list-title">TIC VIDEO - 10</h3>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+    
+            </div>
+    
+        </section>
+	<!-- Church Memories End -->
+
+    <!-- Subscribe Start -->
+
+    <section class="subscribe">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5 col-md-12 col-sm-12">
+            <h3 class="text-white">Let’s Keep in Touch!</h3>
+
+            <p class="text-white">
+              Subscribe to keep up with fresh news and exciting updates.
+            </p>
+          </div>
+
+          <div class="col-lg-7 col-md-12 col-sm-12">
+            <form>
+              <input
+                type="text"
+                name="Text"
+                placeholder="Enter Your Email Address..."
+              />
+
+              <button>Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscribe End -->
+
+        <!-- Footer One Start -->
+
+        <footer></footer>
+        
+        <!-- Footer One End -->
+
+    <!-- Scroll to top -->
+
+    <button id="scrollTop" class="scrollTopStick">
+      <svg viewBox="0 0 490.523 490.523" fill="#fff" height="15"> <path style="fill:#FFC107;" d="M487.411,355.047L252.744,120.38c-4.165-4.164-10.917-4.164-15.083,0L2.994,355.047 
+        c-4.093,4.237-3.976,10.99,0.262,15.083c4.134,3.993,10.687,3.993,14.821,0l227.115-227.115l227.115,227.136 c4.237,4.093,10.99,3.976,15.083-0.261c3.993-4.134,3.993-10.688,0-14.821L487.411,355.047z"></path> <path d="M479.859,373.266c-2.831,0.005-5.548-1.115-7.552-3.115L245.192,143.015L18.077,370.151 c-4.237,4.093-10.99,3.976-15.083-0.262c-3.993-4.134-3.993-10.687,0-14.821l234.667-234.667c4.165-4.164,10.917-4.164,15.083,0 l234.667,234.667c4.159,4.172,4.148,10.926-0.024,15.085C485.388,372.146,482.681,373.265,479.859,373.266z"></path> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> <g> </g> </svg>
+    </button>
+
+    <!-- Donation Modal -->
+    <div
+      class="modal fade donation-model"
+      id="staticBackdrop"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-labelledby="staticBackdropLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">Donate Now</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="donation-data">
+              <h2>Stand Up the Church Climate Crisis</h2>
+
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed
+                totam rem ape eaque.
+              </p>
+
+              <div class="donation-form">
+                <div class="custom-donation-amount">
+                  <span class="text-white">$</span>
+                  <input
+                    class="donated_amount"
+                    type="number"
+                    placeholder="Custom Amount"
+                  />
+                </div>
+
+                <ul class="list-unstyled aos-init aos-animate">
+                  <li>
+                    <a class="donating" href="JavaScript:void(0)"
+                      >$<span class="donation_amount">5</span></a
+                    >
+                  </li>
+
+                  <li>
+                    <a class="donating" href="JavaScript:void(0)"
+                      >$<span class="donation_amount">10</span></a
+                    >
+                  </li>
+
+                  <li>
+                    <a class="donating" href="JavaScript:void(0)"
+                      >$<span class="donation_amount">20</span></a
+                    >
+                  </li>
+
+                  <li>
+                    <a class="donating" href="JavaScript:void(0)"
+                      >$<span class="donation_amount">30</span></a
+                    >
+                  </li>
+                </ul>
+
+                <a class="theme-btn" href="JavaScript:void(0)">Donate Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Jquery -->
+    <script src="../assets/js/jquery.min.js"></script>
+    <!-- Waypoint -->
+    <script src="../assets/js/jquery.waypoints.min.js"></script>
+    <!-- Counter -->
+    <script src="../assets/js/jquery.counterup.min.js"></script>
+    <!-- Slick Slider Js -->
+    <script src="../assets/js/slick.min.js"></script>
+    <!-- Animate on scroll Js -->
+    <script src="../assets/js/aos.js"></script>
+    <!-- Fontawesome Js -->
+    <script src="../assets/js/fontawesome.js"></script>
+    <!-- Fancybox Js -->
+    <script src="../assets/js/jquery.fancybox.min.js"></script>
+    <!-- Bootstrap Js -->
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <!-- Custom Js -->
+    <script src="../assets/js/custom.js"></script>
+    <!-- Template Js -->
+	  <script src="../assets/js/reuse.js"></script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const mainVideo = document.querySelector(".main-video-container iframe");
+            const mainTitle = document.querySelector(".main-vid-title");
+            const videoList = document.querySelectorAll(".video-list-container .list");
+
+            videoList.forEach((video) => {
+                video.addEventListener("click", () => {
+                    // Remove active class from all videos
+                    videoList.forEach((v) => v.classList.remove("active"));
+
+                    // Set active class to the clicked video
+                    video.classList.add("active");
+
+                    // Change the main video source and title
+                    mainVideo.src = video.getAttribute("data-src");
+                    mainTitle.textContent = video.getAttribute("data-title");
+                });
+            });
+        });
+
+
+    </script>
+
+
+  </body>
+</html>

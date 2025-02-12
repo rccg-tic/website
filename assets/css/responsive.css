@@ -531,9 +531,9 @@
 
 	ul.check-list li:before, ul.heart-list li:before, ul.church-list li:before {
 
-	    width: 20px;
+	    width: 40px;
 
-	    height: 20px;
+	    height: 40px;
 
 	}
 
@@ -590,7 +590,7 @@
 	    margin-top: 5px;
 	}
 	.footer-one ul.footer-events li p.post-date::before {
-	    content: url("../images/calendar-clr.svg");
+	    content: url("../images/calendar-cl1.png");
 	    width: 18px;
 	    height: 18px;
 	}
