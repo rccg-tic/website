@@ -1174,6 +1174,18 @@
   <script src="assets/js/reuse.js"></script>
 
 
+  
+  <script>
+		// Load subscribe.php into the container
+		fetch('templates/subscribe.php')
+			.then(response => response.text())
+			.then(data => {
+				document.getElementById('subscribe-container').innerHTML = data;
+			})
+			.catch(error => {
+				console.error('Error loading subscribe form:', error);
+			});
+		</script>
 
 
   </body>

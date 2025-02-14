@@ -354,37 +354,7 @@
 
 	<!-- Subscribe Start -->
 
-	<section class="subscribe">
-
-		<div class="container">
-
-			<div class="row align-items-center">
-
-				<div class="col-lg-5 col-md-12 col-sm-12">
-
-					<h3 class="text-white">Let’s Keep in Touch!</h3>
-
-					<p class="text-white">Subscribe to keep up with fresh news and exciting updates.</p>
-
-				</div>
-
-				<div class="col-lg-7 col-md-12 col-sm-12">
-
-					<form>
-
-						<input type="text" name="Text" placeholder="Enter Your Email Address...">
-
-						<button>Subscribe</button>
-
-					</form>
-
-				</div>
-
-			</div>
-
-		</div>
-
-	</section>
+    <div id="subscribe-container"></div>
 
 	<!-- Subscribe End -->
 
@@ -473,6 +443,20 @@
 	<!-- Template Js -->
 
   	<script src="../assets/js/reuse.js"></script>
+
+	  
+	  <script>
+		// Load subscribe.php into the container
+		fetch('../templates/subscribe.php')
+			.then(response => response.text())
+			.then(data => {
+				document.getElementById('subscribe-container').innerHTML = data;
+			})
+			.catch(error => {
+				console.error('Error loading subscribe form:', error);
+			});
+		</script>
+
 	
 </body>
 </html>

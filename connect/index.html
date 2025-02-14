@@ -57,12 +57,11 @@
 	</div>
 	<!-- Loader End -->
 
+	<!-- Header One Start -->
 
-    <!-- Header One Start -->
+	<header></header>
 
-    <header></header>
-  
-    <!-- Header One Start -->
+	<!-- Header One Start -->
 
 	<!-- Banner Start -->
 
@@ -91,7 +90,7 @@
 	<section class="gap contact-us">
 		<div class="heading">
 			<h2 class="m-auto">
-				If You Have any Questions Feel Free to Contact Us
+				If You Have any Questions or Suggestions Feel Free to Contact Us
 			</h2>
 		</div>
 
@@ -136,24 +135,25 @@
 				</div>
 
 				<div class="col-lg-6 col-md-12 col-sm-12">
-					<form>
-						<input type="text" name="text" placeholder="Full Name" data-aos="fade-up" data-aos-delay="100"
-							data-aos-duration="400" />
+					<form id="contact-form">
+						<input type="text" name="full_name" id="full-name" placeholder="Full Name" data-aos="fade-up"
+							data-aos-delay="100" data-aos-duration="400" required />
 
-						<input type="email" name="email" placeholder="Email Id" data-aos="fade-up" data-aos-delay="200"
-							data-aos-duration="500" />
+						<input type="email" name="email" id="email" placeholder="Email Id" data-aos="fade-up"
+							data-aos-delay="200" data-aos-duration="500" required />
 
-						<input type="text" name="text" placeholder="Subject" data-aos="fade-up" data-aos-delay="300"
-							data-aos-duration="600" />
+						<input type="text" name="subject" id="subject" placeholder="Subject" data-aos="fade-up"
+							data-aos-delay="300" data-aos-duration="600" required />
 
-						<textarea placeholder="Your Message" data-aos="fade-up" data-aos-delay="400"
-							data-aos-duration="700"></textarea>
+						<textarea name="message" id="message" placeholder="Your Message" data-aos="fade-up"
+							data-aos-delay="400" data-aos-duration="700" required></textarea>
 
 						<button type="submit" class="theme-btn" data-aos="fade-up" data-aos-delay="400"
 							data-aos-duration="800">
 							Send Message
 						</button>
 					</form>
+					<div id="contact-message" style="display: none"></div>
 				</div>
 			</div>
 
@@ -241,12 +241,11 @@
 					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.87599631328!2d3.445375827699891!3d6.79
 					9997948569949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bc18147dc2343%3A0x65bc161a36111d04!2sThe%
 					20Redeemed%20Christian%20Church%20Of%20God%2C%20The%20Inspiration%20Center!5e0!3m2!1sen!2sng!4v1738600279645!5
-					m2!1sen!2sng" width="100%" height="650" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="
+					m2!1sen!2sng" width="100%" height="650" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="
 					no-referrer-when-downgrade">
 					</iframe>
 				</div>
 			</div>
-
 		</div>
 	</section>
 
@@ -254,35 +253,15 @@
 
 	<!-- Subscribe Start -->
 
-	<section class="subscribe">
-		<div class="container">
-			<div class="row align-items-center">
-				<div class="col-lg-5 col-md-12 col-sm-12">
-					<h3 class="text-white">Let’s Keep in Touch!</h3>
-
-					<p class="text-white">
-						Subscribe to keep up with fresh news and exciting updates.
-					</p>
-				</div>
-
-				<div class="col-lg-7 col-md-12 col-sm-12">
-					<form>
-						<input type="text" name="Text" placeholder="Enter Your Email Address..." />
-
-						<button>Subscribe</button>
-					</form>
-				</div>
-			</div>
-		</div>
-	</section>
+	<div id="subscribe-container"></div>
 
 	<!-- Subscribe End -->
 
-        <!-- Footer One Start -->
+	<!-- Footer One Start -->
 
-        <footer></footer>
-        
-        <!-- Footer One End -->
+	<footer></footer>
+
+	<!-- Footer One End -->
 
 	<!-- Scroll to top -->
 
@@ -381,8 +360,53 @@
 	<!-- Custom Js -->
 
 	<script src="../assets/js/custom.js"></script>
-    <!-- Template Js -->
-	  <script src="../assets/js/reuse.js"></script>
+	<!-- Template Js -->
+	<script src="../assets/js/reuse.js"></script>
+
+	<script>
+
+document.getElementById('contact-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    var fullName = document.getElementById('full-name').value;
+    var email = document.getElementById('email').value;
+    var subject = document.getElementById('subject').value;
+    var message = document.getElementById('message').value;
+    var messageElement = document.getElementById('contact-message');
+
+    fetch('../includes/submit_contact.php', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: 'full_name=' + encodeURIComponent(fullName) +
+              '&email=' + encodeURIComponent(email) +
+              '&subject=' + encodeURIComponent(subject) +
+              '&message=' + encodeURIComponent(message),
+    })
+    .then(response => response.text())
+    .then(data => {
+        messageElement.textContent = data;
+        messageElement.style.display = 'block';
+    })
+    .catch(error => {
+        messageElement.textContent = 'An error occurred. Please try again.';
+        messageElement.style.display = 'block';
+    });
+});
+
+
+
+		// Load subscribe.php into the container
+		fetch("../templates/subscribe.php")
+			.then((response) => response.text())
+			.then((data) => {
+				document.getElementById("subscribe-container").innerHTML = data;
+			})
+			.catch((error) => {
+				console.error("Error loading subscribe form:", error);
+			});
+	</script>
 </body>
 
 </html>

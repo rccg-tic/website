@@ -19,6 +19,9 @@
 
 	<title>RCCG TIC || Sermons</title>
 
+	<!-- Favicon -->
+
+	<link rel="icon" type="image/x-icon" href="../assets/images/banner-logo.png">
 
 
 	<!-- Bootstrap -->
@@ -475,22 +478,25 @@
 
 
 	<!-- Subscribe Two Start -->
+
 	<section class="gap subscribe-two">
 		<div class="container">
 			<div class="row">
 				<div class="data">
 					<h2>Need to share a Prayer?</h2>
 					<p class="m-auto font-bold">Send in your prayer request below or email us at <span>therccgtic@gmail.com</span></p>
-					<form>
+					<form id="prayer-form">
 						<div class="shape">
-							<input type="text" name="Text" placeholder="Please Enter Your Prayer...">
+							<input type="text" name="prayer_text" id="prayer-text" placeholder="Please Enter Your Prayer..." required>
 						</div>
 						<button type="submit" class="theme-btn">Send Prayer</button>
 					</form>
+					<div id="prayer-message" style="display: none;"></div>
 				</div>
 			</div>
 		</div>
 	</section>
+
 	<!-- Subscribe Two End -->
 
 
@@ -606,6 +612,32 @@
 	<!-- Template Js -->
 
   	<script src="../assets/js/reuse.js"></script>
+
+	  <script>
+		document.getElementById('prayer-form').addEventListener('submit', function(event) {
+			event.preventDefault();
+		
+			var prayerText = document.getElementById('prayer-text').value;
+			var messageElement = document.getElementById('prayer-message');
+		
+			fetch('../includes/submit_prayer.php', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/x-www-form-urlencoded',
+				},
+				body: 'prayer_text=' + encodeURIComponent(prayerText),
+			})
+			.then(response => response.text())
+			.then(data => {
+				messageElement.textContent = data;
+				messageElement.style.display = 'block';
+			})
+			.catch(error => {
+				messageElement.textContent = 'An error occurred. Please try again.';
+				messageElement.style.display = 'block';
+			});
+		});
+		</script>
 
 
 </body>
