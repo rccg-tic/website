@@ -583,7 +583,7 @@ table {
     display: flex;
     align-items: center;
 }
-.contacts p{
+.contacts a{
     color: #111;
 }
 .contacts:not(:last-child) {
