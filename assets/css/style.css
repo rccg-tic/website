@@ -518,6 +518,8 @@ table {
     font-weight: bold;
     text-transform: uppercase;
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
     position: relative;
     overflow: hidden;
     z-index: 0;
