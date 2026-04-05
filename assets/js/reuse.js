@@ -1,7 +1,15 @@
 document.addEventListener("DOMContentLoaded", function () {
+    
+    // Pro-tip: Using an absolute path (/) ensures this works whether 
+    // you are on the homepage (/) or a subpage (/about/)
+    const templatePath = "/templates/";
+
     // Include Header
-    fetch("../templates/header.html")
-        .then((response) => response.text())
+    fetch(templatePath + "header.html")
+        .then((response) => {
+            if (!response.ok) throw new Error("Network response was not ok");
+            return response.text();
+        })
         .then((data) => {
             document.querySelector("header").innerHTML = data;
 
@@ -12,19 +20,28 @@ document.addEventListener("DOMContentLoaded", function () {
         .catch((error) => console.error("Error loading header:", error));
 
     // Load Footer
-    fetch("../templates/footer.html")
-        .then((response) => response.text())
+    fetch(templatePath + "footer.html")
+        .then((response) => {
+            if (!response.ok) throw new Error("Network response was not ok");
+            return response.text();
+        })
         .then((data) => {
             document.querySelector("footer").innerHTML = data;
         })
         .catch((error) => console.error("Error loading footer:", error));
 
     // Load Declarations
-    fetch("../templates/declarations.html")
-        .then((response) => response.text())
+    fetch(templatePath + "declarations.html")
+        .then((response) => {
+            if (!response.ok) throw new Error("Network response was not ok");
+            return response.text();
+        })
         .then((data) => {
-            document.querySelector("#declarations-container").innerHTML = data;
-            initializeCSlick(); // Initialize Slick after loading declarations
+            const declContainer = document.querySelector("#declarations-container");
+            if (declContainer) {
+                declContainer.innerHTML = data;
+                initializeCSlick(); // Initialize Slick after loading declarations
+            }
         })
         .catch((error) => console.error("Error loading declarations:", error));
 });
@@ -32,11 +49,11 @@ document.addEventListener("DOMContentLoaded", function () {
 // Function to set active class on navigation links
 function setActiveClass() {
     const navLinks = document.querySelectorAll(".nav-link");
-    const currentPage = window.location.pathname.split("/").pop();
+    const currentPage = window.location.pathname.split("/").pop() || "index.html"; // Fallback for root
 
     navLinks.forEach((link) => {
         // If the link matches the current page, add the 'active' class
-        if (link.getAttribute("href") === currentPage) {
+        if (link.getAttribute("href") === currentPage || link.getAttribute("href") === "/" + currentPage) {
             link.classList.add("active");
         }
     });
